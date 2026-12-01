@@ -1,0 +1,11 @@
+{
+  "upstream": "https://github.com/Anjiang-Wei/Astra",
+  "revision": "34380e20a6714794202c0079d397b00c1b71b6f2",
+  "license_declaration": "Upstream README declares Apache License 2.0; original source retained in vendor/Astra",
+  "rms_origin": "test/rms/rms_v1.cu",
+  "silu_origin": "test/silu/silu_mul_v1.cu",
+  "reused": "RMS two-pass shared-memory reduction and apply kernel structure; SiLU row-grid and elementwise loop",
+  "adapter_changes": "Removed torch/PyBind dependencies; common standalone FP32 launch API; explicit immutable input and separate y/residual_out outputs; runtime dimensions/strides; SiLU layout extension in target baseline",
+  "evaluation": "Independent CPU oracle and graph timing were implemented for KernelRelay, informed by existing pilot and Astra test abstractions, not copied as exact upstream harness",
+  "claims": "Astra-derived engineering kernels, not exact SGLang implementation or expert optimum, not agent-generated"
+}

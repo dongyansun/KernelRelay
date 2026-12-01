@@ -1,0 +1,41 @@
+{
+  "status": "complete_dev04",
+  "blocker": null,
+  "model": "Qwen3-Coder-30B-A3B-Instruct Q4_K_M",
+  "hardware": "RTX A6000 SM86, verified",
+  "tasks": [
+    {
+      "family": "rms",
+      "target_case_id": "rms-fp32-1024x8192",
+      "initial_source": "astra_trial/evaluation/fixtures/rms_v1_sgl_contract.cu",
+      "sha256": "f4280e73f57860d6556879e53bd028db2370204aad9759e8f4a8190f22e87a8d"
+    },
+    {
+      "family": "silu",
+      "target_case_id": "silu-fp16-32x8192",
+      "initial_source": "vendor/Astra/test/silu/silu_mul_v1.cu",
+      "sha256": "60a89b732c24772fc6f09f8c47f5e2c7816b97fa8f4b2971a0ce6c7271d8094a"
+    },
+    {
+      "family": "merge",
+      "target_case_id": "merge-fp16-768x32x256",
+      "initial_source": "vendor/Astra/test/merge/merge_v1.cu",
+      "sha256": "1bd0ad5e883729445281fa5e416b66f7d99457232457566bb40bb4c7d035eaf3"
+    }
+  ],
+  "reference_cohort": "astra-qwen-dev02",
+  "evaluation": {
+    "contract": "sgl_full",
+    "merge_outputs": "preallocated",
+    "independent_evaluator": "astra_trial/evaluation/evaluate.py",
+    "evaluator_sha256": "ad1517ca178981309a02a8e500acc60c578a1a166ead74649c8896c385159894"
+  },
+  "required_adaptations": [
+    "Local Qwen OpenAI-compatible endpoint; no paid provider fallback",
+    "PyTorch extension task adapter for official KernelBlaster compilation/profiling interfaces",
+    "Verify NCU availability and permissions; do not substitute latency for profiling",
+    "Record actual candidate attempts including repairs; upstream iterations are not equivalent to prior five candidates"
+  ],
+  "results": "reports/kernelblaster-qwen-dev04/results.json",
+  "remote_results": "/path/to/kernelrelay/results/kernelblaster-qwen-dev04"
+}

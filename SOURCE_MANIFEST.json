@@ -1,0 +1,1273 @@
+{
+  "description": "Source file hashes before portability edits and documentation cleanup. Original research files are preserved separately.",
+  "files": [
+    {
+      "file": "astra_trial/DEBATE.md",
+      "source_sha256": "7814a30eb6f373efc50f05b5b0cc67cd6822cd178f63ed0bbf2d3bf09dc3c124"
+    },
+    {
+      "file": "astra_trial/README.md",
+      "source_sha256": "230bea73e2eec01e6e93719c60deda1aeff7dde884074605cf5fb1b6c5f92b2f"
+    },
+    {
+      "file": "astra_trial/batch.py",
+      "source_sha256": "174b19e2f153cea05199e474e68da505ff4abe5518f04a38890d4b19619e8fad"
+    },
+    {
+      "file": "astra_trial/debate_pilot.py",
+      "source_sha256": "c78d0125dbd5d52c261b99fb9340d4232197924e65ea833f1b3ea95cec050dce"
+    },
+    {
+      "file": "astra_trial/environment_probe.py",
+      "source_sha256": "fa108d43b20bbeac23f5eaca2402c32e3beba8b97d20e26fb1b04875b447bd42"
+    },
+    {
+      "file": "astra_trial/evaluation/README.md",
+      "source_sha256": "4200e07d056e4d8bbbadba41af19644e1a598590fcede5aa411a75149695296f"
+    },
+    {
+      "file": "astra_trial/evaluation/contracts.py",
+      "source_sha256": "0fd6d3dc33620952a0bb2fe8a335ed22cd0e5bc8dd9fa3feb822ff346e0abc9e"
+    },
+    {
+      "file": "astra_trial/evaluation/evaluate.py",
+      "source_sha256": "ad1517ca178981309a02a8e500acc60c578a1a166ead74649c8896c385159894"
+    },
+    {
+      "file": "astra_trial/evaluation/fixtures/provenance.json",
+      "source_sha256": "fe4a2eb13d656a2ff32a0314963d66acc6f1800d4ebb851ec7f1fd33e9034663"
+    },
+    {
+      "file": "astra_trial/evaluation/fixtures/rms_v1_sgl_contract.cu",
+      "source_sha256": "f4280e73f57860d6556879e53bd028db2370204aad9759e8f4a8190f22e87a8d"
+    },
+    {
+      "file": "astra_trial/evaluation/test_evaluate.py",
+      "source_sha256": "b8200995e937b6d4d532506e4a3f8c100d7782b446067d9465cad1397976ce69"
+    },
+    {
+      "file": "astra_trial/execution_status.json",
+      "source_sha256": "0e3bd685240a1a455600ae18fe92c2acadf25f27f3d45b5f5754cb563e056fa8"
+    },
+    {
+      "file": "astra_trial/protocol.md",
+      "source_sha256": "7091d7624610c49c3c57938b458e0a7ee5e2435dd24d435b36d0368bd56405ac"
+    },
+    {
+      "file": "astra_trial/report.py",
+      "source_sha256": "56e1410f342d0c686f4d24e441da16990c66aaf59337c87508d71b2c58281451"
+    },
+    {
+      "file": "astra_trial/roles_adapter.py",
+      "source_sha256": "c0cde4ff36670418c24826c21086a6e21f4f0f7e3ec9ad7904de2ed3eeb2a949"
+    },
+    {
+      "file": "astra_trial/runner.py",
+      "source_sha256": "0da88374eca077b213cc99ada7c68d08ad4f55b15c85492a33a372baf5e19af4"
+    },
+    {
+      "file": "astra_trial/test_debate.py",
+      "source_sha256": "19a3606c95911b6d46932c3cb094c1e65aae211d2d6ed23266c3fd0d16daed12"
+    },
+    {
+      "file": "evaluation/README.md",
+      "source_sha256": "948bc2ee5715f0c0e77ec72e28969665a5d89f5d76ee87c384d197ed0c4087ea"
+    },
+    {
+      "file": "evaluation/driver.cu",
+      "source_sha256": "8e05f7ef2f4cfb250f775d4bae5ee2c5c69bdf30b66adacc0239397b2aaf8077"
+    },
+    {
+      "file": "evaluation/evaluate.py",
+      "source_sha256": "17ff25176eb46e1b42992f011109eee12080d765673a5c117f73c5eaf388d307"
+    },
+    {
+      "file": "evaluation/test_compile_cache.py",
+      "source_sha256": "ad4ce4f3ce4f81bf452f1e5ad59b874bcd008db90c42feb1b5c2d3beb8c5c5a4"
+    },
+    {
+      "file": "extensions/kernelblaster_prior/README.md",
+      "source_sha256": "cd49be6cd2020a2a8211239cd07218ab14756b2cfa878429375770d72178de59"
+    },
+    {
+      "file": "extensions/kernelblaster_prior/artifacts/expert_priors.json",
+      "source_sha256": "6d4e972e459473055914f395b1cf7ae8292d9dd0d05f505804695f2bb62f3834"
+    },
+    {
+      "file": "extensions/kernelblaster_prior/artifacts/manifest.json",
+      "source_sha256": "4f9033c01e6f62825c0ce5da7007b1ef0ced066f520d2606c36d536c17a67626"
+    },
+    {
+      "file": "extensions/kernelblaster_prior/artifacts/next_bank.json",
+      "source_sha256": "791353b00b0331029877a29e12d33e96c63a46b25061ba3ddf48b380bf21908d"
+    },
+    {
+      "file": "extensions/kernelblaster_prior/artifacts/offline_replay.json",
+      "source_sha256": "25fe1b05f683d9c6c4308faf46b588b4f57c64d3d69dc7ab226c7d4e4858166e"
+    },
+    {
+      "file": "extensions/kernelblaster_prior/artifacts/offline_replay.md",
+      "source_sha256": "845f94a7a63c6a085d4f900a03bf4a5327819344c1404850970a45b95c78f6f9"
+    },
+    {
+      "file": "extensions/kernelblaster_prior/build.py",
+      "source_sha256": "3db3262414494df294d32371eac7d2cf7c4557331a1ddc4e7216e91ca44fd660"
+    },
+    {
+      "file": "extensions/kernelblaster_prior/prior_bank.py",
+      "source_sha256": "3e0210f897e698f987dd3c83849ee8da99d9c411ed4efb8c1c4d2b43951d9271"
+    },
+    {
+      "file": "extensions/kernelblaster_prior/replay.py",
+      "source_sha256": "b42e3299768d64bdda5ba451d53f7c1301d86d869e9f0487fa0ceebe29ff9d85"
+    },
+    {
+      "file": "extensions/kernelblaster_prior/test_prior_bank.py",
+      "source_sha256": "a1537d53cfa31dbd513dcd0f3be7eab415e51dc0b741e2e80568a12200026b88"
+    },
+    {
+      "file": "figures/gen_fig_pilot_curves.py",
+      "source_sha256": "8b4435587b4faccd8843d2d42893cb40c14e909b2724acaea5d40513f7223441"
+    },
+    {
+      "file": "inference/provenance.json",
+      "source_sha256": "b2df6667ff22aa109813d7b8ef64d8063a03250a66e2d9bffd84163b69d9545f"
+    },
+    {
+      "file": "kernelblaster_trial/README.md",
+      "source_sha256": "65a25e9aa6fe02404c25f02e2c65d5fe203879954e22877a18d07ccfebe346fc"
+    },
+    {
+      "file": "kernelblaster_trial/profile_one.py",
+      "source_sha256": "213b8225499ef3a09c4e6d6b1275e838a4b5d29b99a66ec919523884975b0552"
+    },
+    {
+      "file": "kernelblaster_trial/provenance.json",
+      "source_sha256": "3038198c77d2503db06e3725c2285040e7340c100c57d690aef163ce163d9d12"
+    },
+    {
+      "file": "kernelblaster_trial/report.py",
+      "source_sha256": "078557121c2b3c40256f89a6aaaf1e46fae7edca9c65397acc25d730ec022c9e"
+    },
+    {
+      "file": "kernelblaster_trial/requirements-dev04.freeze.txt",
+      "source_sha256": "f1494d8b46f9202d28b8bbb1de1aba82fc51ad7e62ff6704c452c2ea585d0b3e"
+    },
+    {
+      "file": "kernelblaster_trial/run.py",
+      "source_sha256": "dbbc36d9bc1d4c4d19f55e039267bca8cb2351c417bc3745eb4ad6984f660913"
+    },
+    {
+      "file": "kernelblaster_trial/task_manifest.json",
+      "source_sha256": "2a805dd237bf173b06f47a3b5c905d40e8372b587a268faf81c3a2aa9de09ec1"
+    },
+    {
+      "file": "matrix.py",
+      "source_sha256": "f9717aff46fcef73e0ab1f8772fbd2001596c6e6960be814c3f0e71f46714399"
+    },
+    {
+      "file": "memory.py",
+      "source_sha256": "9c99243798815d2c38afc5c0d68012461ced781436ef3c0f2de1e868da131e52"
+    },
+    {
+      "file": "model_client.py",
+      "source_sha256": "283a6e05792366678734acbb8c2e71dace0e702e0ea4c173c67eaae8a83d244a"
+    },
+    {
+      "file": "report.py",
+      "source_sha256": "2a10e2dde684ed7e91771a0a9a947e490eb1466d99bc1521eb61924678b4607c"
+    },
+    {
+      "file": "reports/astra-qwen-dev02/results.csv",
+      "source_sha256": "a56814c113aa1ef3336da81859dde9a1bc5832303caff12635e4069bf70c1a9e"
+    },
+    {
+      "file": "reports/astra-qwen-dev02/results.md",
+      "source_sha256": "eb51e64e6fa62912c6b59101cf3099b7640cbad53742e9653ee7ee1239ae78ea"
+    },
+    {
+      "file": "reports/qwen-development-pilot/results.md",
+      "source_sha256": "58ed4c0a93fd94e04baa2a9e040ab329a6b91c9570491915654d601adb5038a2"
+    },
+    {
+      "file": "reports/qwen-development-pilot/runs.json",
+      "source_sha256": "bfa7e09e12f54d7a74f8cad4bfa0c8bcb9d615d716353232ebd4aa6dcdd588ca"
+    },
+    {
+      "file": "reports/qwen-development-pilot/summary.csv",
+      "source_sha256": "8ca8f533979f14b0c85cae5345ffc537a43973558506b1347f6ae4a03fedbb17"
+    },
+    {
+      "file": "research/REPORTING_GUIDE.md",
+      "source_sha256": "ac3a4948c725906f4acb8d9e641cee371f1f642eeefc4fc78112164948a51655"
+    },
+    {
+      "file": "research/protocol.md",
+      "source_sha256": "0b44492f5f85712f4832dcc9eab9bcd2f4bac2d86e9ab30423a254d366fcaa97"
+    },
+    {
+      "file": "roles.py",
+      "source_sha256": "ee4b3bfe4d12311f08172643b5831eb2de7510dd4bf1207aa5c2d48daacac311"
+    },
+    {
+      "file": "run.py",
+      "source_sha256": "7dae5051432a7631fc863ade1daf85da1be107dad9b2fa9c6e783d44b8ed8ad6"
+    },
+    {
+      "file": "tasks/CONTRACT.md",
+      "source_sha256": "9bcf799c07d7c4f242f2b15135796c2e3b9695cc7123045e841da15fd0b5190f"
+    },
+    {
+      "file": "tasks/baselines/rms.cu",
+      "source_sha256": "a5beb5b1ea64d1d0c38ff1596c3d3f9265c8087e15a086f9d1ed8257025e8cc4"
+    },
+    {
+      "file": "tasks/baselines/silu.cu",
+      "source_sha256": "abdccebb398470962cf07e5d5915486184543eadae41dc75933a70c18a063f2f"
+    },
+    {
+      "file": "tasks/catalog.json",
+      "source_sha256": "dbc8ae963d90cc6c8960b83a3782d771ad62fe3a7b228aa1fa8b2f4e11faacb4"
+    },
+    {
+      "file": "tasks/provenance.json",
+      "source_sha256": "50f34f53e28a4b163f934f3e135fa1c49a198fa3390b553dd2339d10b14bc468"
+    },
+    {
+      "file": "tasks/sources/rms.cu",
+      "source_sha256": "5f66df2354b1e67ce85fdf816a6408014d4b82d706e505cbb86fe14b4df144e5"
+    },
+    {
+      "file": "tasks/sources/silu.cu",
+      "source_sha256": "e2f0609419fff5cc918570df8946b3123cac5a7fc70bd3a3eb1a54291bb7e80b"
+    },
+    {
+      "file": "test_memory.py",
+      "source_sha256": "bbb47c92143aa5b7fd2e9f5c2eb13c3cb1872d6f9e69a26ae9e8debacc44d131"
+    },
+    {
+      "file": "tests/pilot_curves_test.py",
+      "source_sha256": "66ff0fee673d331fa53e9b7ee0502a9068cdf9bd25c0663dcb38e6383b419fe4"
+    },
+    {
+      "file": "tests/report_test.py",
+      "source_sha256": "45f126911d70a939c2662c0071f5a64373b684da1f02a5fec329280ca5c04a97"
+    },
+    {
+      "file": "tests/run_test.py",
+      "source_sha256": "955fed4a0fcc0927ca89238b5e3242a9e966d9dcdeb6273361cdc1f82f257282"
+    },
+    {
+      "file": "vendor/Astra/README.md",
+      "source_sha256": "131762d4c4d40745040c4806d8d5aaae92325f5ddb55eba4760dc075f97485bb"
+    },
+    {
+      "file": "vendor/Astra/cuda_kernel_optimizer_multi.py",
+      "source_sha256": "3e9a5b18d9f84089925406647384d3dbbdc83e399351d757ed1ce3a69e8734c6"
+    },
+    {
+      "file": "vendor/Astra/format.py",
+      "source_sha256": "1e15db8526f00763cd9da22e00aa76ca907b10d379a38f03b49e86e53838ed69"
+    },
+    {
+      "file": "vendor/Astra/prompts.py",
+      "source_sha256": "995b893f0a62d2f8b44131a721b6a095bc9f65f95d15630d8ae1e84ebaf1df63"
+    },
+    {
+      "file": "vendor/Astra/requirements.txt",
+      "source_sha256": "1c2cfac1c74eae341b19edfc0ff2c4b748068385411eb6030ddb6cb949f40501"
+    },
+    {
+      "file": "vendor/Astra/test/merge/merge_test.py",
+      "source_sha256": "db502d2139967ae4dba4c4ecb5395d938fc1b2ee9ef4821d1ac9c523761464e0"
+    },
+    {
+      "file": "vendor/Astra/test/merge/merge_ultimate.cu",
+      "source_sha256": "3b4585a7e9c9b7b45b6c29b61ac7c1d209eedbd57829ca029bfdf15ab281f2ed"
+    },
+    {
+      "file": "vendor/Astra/test/merge/merge_v1.cu",
+      "source_sha256": "1bd0ad5e883729445281fa5e416b66f7d99457232457566bb40bb4c7d035eaf3"
+    },
+    {
+      "file": "vendor/Astra/test/rms/rms_ultimate.cu",
+      "source_sha256": "052c3dfa122fb72046b133abbae39d69298d4ae8f9a697111b06603755b92f46"
+    },
+    {
+      "file": "vendor/Astra/test/rms/rms_v1.cu",
+      "source_sha256": "5186ca418a7156587aaedecacde08cae7da4906b6148be3e06f36362ea38052b"
+    },
+    {
+      "file": "vendor/Astra/test/rms/rmsnorm_test.py",
+      "source_sha256": "bdc9e64d7c55d6fa38610119e2dce3471b841db1f8765ff5b06caec4156bea89"
+    },
+    {
+      "file": "vendor/Astra/test/silu/silu_mul_ultimate.cu",
+      "source_sha256": "f9348efc8f01d2a59585f132d5e688c31799ea315bb557e241ee7d9d7db9ceda"
+    },
+    {
+      "file": "vendor/Astra/test/silu/silu_mul_v1.cu",
+      "source_sha256": "60a89b732c24772fc6f09f8c47f5e2c7816b97fa8f4b2971a0ce6c7271d8094a"
+    },
+    {
+      "file": "vendor/Astra/test/silu/test_silu.py",
+      "source_sha256": "3832e646c9fd8043a90be8415ec13c50556be0e5540e4cf843d202c20f5cb364"
+    },
+    {
+      "file": "vendor/Astra/test.py",
+      "source_sha256": "3232baa0400a84e883d97131094bc0bd9c7c49688721e8da6885f1acc3ea1fed"
+    },
+    {
+      "file": "vendor/KernelBlaster/.gitignore",
+      "source_sha256": "d2e1146827a5a89aed70214625cbebcc852a961e65d7d1f2f5274dab617ad0a5"
+    },
+    {
+      "file": "vendor/KernelBlaster/CONTRIBUTING.md",
+      "source_sha256": "f5b07af0c226ac02e0df7aa8aa7d756a370021e27e82db574d63a38f7d4581d9"
+    },
+    {
+      "file": "vendor/KernelBlaster/LICENSE",
+      "source_sha256": "655cdbbe824a5d219f8278f86046b23e27dc2d925ef1c393e96fb374f24cfa46"
+    },
+    {
+      "file": "vendor/KernelBlaster/README.md",
+      "source_sha256": "062a19e41444565f92ffc5e6e517ac32cc6860d4971b5da7670280286d1718ea"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/__init__.py",
+      "source_sha256": "ff7da714dc8979efa6b42ae42ee2cc0cc844a1d67f87097d54526b0f6473fdb9"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/dataset.py",
+      "source_sha256": "b1455a9d39f1b0d55d2f220c31e4fcd45af90f5da97b766cce2ba3d8f4651545"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/README.md",
+      "source_sha256": "963eaf60c5eb1f09eb5b72b4e077dc28be38c37082e2aded1a2c5f872cd8d0a2"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/001_Square_matrix_multiplication/init.cu",
+      "source_sha256": "4201605894c95ac8c9518324b4a85eecda4259c0c812f23d3c9ff6b143391ba3"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/002_Standard_matrix_multiplication/init.cu",
+      "source_sha256": "6d19b3d9dd42f9f0d3a69d669ae3f1dda313a35a19e69f41c5d697b4adacf291"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/003_Batched_matrix_multiplication/init.cu",
+      "source_sha256": "69889cc72142e304da22038023fe6c5d1da049a610c01bebde9849e75f4a72ed"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/004_Matrix_vector_multiplication/init.cu",
+      "source_sha256": "8beb4786b3dbea3e23252ac892caa3fb6cf52b934d01194ee1460271143d7a27"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/005_Matrix_scalar_multiplication/init.cu",
+      "source_sha256": "af294e2f61435249b8a8ee6fd220475c083e375b27f0c3d1ea23baae43a7bf26"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/007_Matmul_with_small_K_dimension/init.cu",
+      "source_sha256": "2c9a2da66dbded6a90f69beacf3f45445d7f9d600bd39343c261469d64c41f78"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/008_Matmul_with_irregular_shapes/init.cu",
+      "source_sha256": "d4eaf5384b63f10e4fad486dd318708dfb1138477db5dfbca63882dedfb3a431"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/009_Tall_skinny_matrix_multiplication/init.cu",
+      "source_sha256": "4637743df9a191a849fc8d25ab58f3cc762a10f221a78afaca24093170690779"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/010_3D_tensor_matrix_multiplication/init.cu",
+      "source_sha256": "6eba45e7a7b43cf81125e12c8e65dc7b4518c23b4c811aef367f832062c6a81d"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/011_4D_tensor_matrix_multiplication/init.cu",
+      "source_sha256": "157fc7b172ea87bb25b77b173990ea05e8c9915c040d50c26712e44363eec1e0"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/012_Matmul_with_diagonal_matrices/init.cu",
+      "source_sha256": "119291541c21045466f69f8b91e56e00ad0aa148542ceb46d561b2dab94179b4"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/013_Matmul_for_symmetric_matrices/init.cu",
+      "source_sha256": "c7be478f03d8e539b9237ceab8c7613564bc8d77576f6012a8fda90a0b741e69"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/014_Matmul_for_upper_triangular_matrices/init.cu",
+      "source_sha256": "307a0666533d6011a89de6621431e0ebcd667ffb392d5d3cc984f30d6422b7d1"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/015_Matmul_for_lower_triangular_matrices/init.cu",
+      "source_sha256": "02dd1fea79bab8325f6b4540103fa5b6c5a8be462f9067d11bcb31cd7cc42cd2"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/016_Matmul_with_transposed_A/init.cu",
+      "source_sha256": "b877b8bad9fac4c24847f06b4a0c69949c428c29f3e96ea490ed67a269e795c3"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/017_Matmul_with_transposed_B/init.cu",
+      "source_sha256": "057dce8e3b5e1e1e4f116e12693cc90917b1111161e8a3c7c0c693e16e4c8139"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/018_Matmul_with_transposed_both/init.cu",
+      "source_sha256": "21bca6dd156ae12ddae160ca6b4557f98996f6035d43325a6f58088b62cca593"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/019_ReLU/init.cu",
+      "source_sha256": "63c83a215dd5b20e45eea25601ded15dc7b49a6dabe1275042631ff4f798e6c0"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/020_LeakyReLU/init.cu",
+      "source_sha256": "e3685b38fca5aea03f119cd3c72d781955de3eb1316b1a300bff05ecb6260187"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/021_Sigmoid/init.cu",
+      "source_sha256": "0c8d6b82a572ea753400be36282f37e7df28cec15e97adfeef2099fe7c5cde75"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/022_Tanh/init.cu",
+      "source_sha256": "9966f9895f4f6e0f393158b41d2339c6d535fcfd0956c559486deff6a8f0828d"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/023_Softmax/init.cu",
+      "source_sha256": "337ea0b9d7825a8a5f67d9352907124149b0502e52a8075dbedba72dc9d79a50"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/024_LogSoftmax/init.cu",
+      "source_sha256": "132aa217b7ec59ebfec35c19def8ab2bb8f1a3cc7b75c1b6669351050a376920"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/025_Swish/init.cu",
+      "source_sha256": "a509e52d7b91ed2dcda75a1bd57db0e8394302c0e3c13dc327dbd886c5b80a9c"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/026_GELU/init.cu",
+      "source_sha256": "69354e1074d1cd0ab420f3640d876a7b0ca96db8fdbb8bd080f6140b0e64ebe3"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/027_SELU/init.cu",
+      "source_sha256": "9e89899e6e0f33a1e080dc3f630ea28b7ee5e997e584530e4b0df2553d16c4ae"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/028_HardSigmoid/init.cu",
+      "source_sha256": "2821d6b7600985d585055e7c776289cfeb5b737d16e3f3004a65ed4c784979b1"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/029_Softplus/init.cu",
+      "source_sha256": "3e700ffbe14129a3513edfe27e898caccee71275fcd0e7eed796266479139991"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/030_Softsign/init.cu",
+      "source_sha256": "e5f8323f2d87d142cba98c09c22c5f7321f823bb1671323d22f942c300dd528e"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/031_ELU/init.cu",
+      "source_sha256": "24ef50145ef69a400ff1a9be501e7b4fa8fec1fe35e50a7179d9b1308a4f598d"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/032_HardTanh/init.cu",
+      "source_sha256": "72b55106167e4349aeed90cf89fcd8da580badd725fc214343bc0c5039a912cb"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/033_BatchNorm/init.cu",
+      "source_sha256": "b8542cd6e04ca27dcdf969f2ef824cae1da8cc033f01e44a00acd03ea7ffafb0"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/034_InstanceNorm/init.cu",
+      "source_sha256": "c52d4c1ae98d981028e9704595ae06ed09c307f1f803478a9fe7b88ba1a794b6"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/035_GroupNorm/init.cu",
+      "source_sha256": "11ab6431ba815741dc158d73f2d5c027360f3fd75f2627b0ceb5181249fdfd71"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/036_RMSNorm/init.cu",
+      "source_sha256": "bb1189a1e6384af59caa0688a72d064df814a990f90b70df04e38b1e26ad2d42"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/037_FrobeniusNorm/init.cu",
+      "source_sha256": "2bcc23359d0a7d0e82795aed0ece75237fd020ac1ee9f3fc8f360758565c39ae"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/038_L1Norm/init.cu",
+      "source_sha256": "5f066d2bded4a41b0d67c1e98365c3fb56938b13bdf5ca84d19e16d5bf78f88d"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/039_L2Norm/init.cu",
+      "source_sha256": "7a9f34585b886046c4208db47493622806b39b25073ea197834a8a6f27f14306"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/040_LayerNorm/init.cu",
+      "source_sha256": "c0a217f7ceed27fa92a0de4856f55204a5512c648aff116a61e719441decaeed"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/041_Max_Pooling_1D/init.cu",
+      "source_sha256": "055cd53585dd19e82049ca998c2ccc60fee1fcb0ac98d4468e8da991a1417942"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/042_Max_Pooling_2D/init.cu",
+      "source_sha256": "a4d19b04a72ba8aacdd82e8e22aafb57ad69fa6a8114566a91e3ad60e459daeb"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/043_Max_Pooling_3D/init.cu",
+      "source_sha256": "a084c0e1070abdc30b5bc668605fb6ca63eab4ee9651739324b268f82ddb26e6"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/044_Average_Pooling_1D/init.cu",
+      "source_sha256": "37bd4ce9c8b873162668cd24c2464112fbc498f6640a55a0b06b47bc6baae5b1"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/045_Average_Pooling_2D/init.cu",
+      "source_sha256": "1a41fc5ed48c292f2deb3b4808af7a106b61101711a2bbc0c36ebbe925e9ca0c"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/046_Average_Pooling_3D/init.cu",
+      "source_sha256": "ae80c1d2038728f23ec0f2e4e94d08089b6f95f7e8d832b542a971c9f1e181b1"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/047_Sum_reduction_over_a_dimension/init.cu",
+      "source_sha256": "3d2a0266a1926840f3e1a39a81020bd68ef960b2df2bd75618239ee33211a797"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/048_Mean_reduction_over_a_dimension/init.cu",
+      "source_sha256": "c4506c818f422ba51b29e9b784071fa7bb8cecd01563e7d909942211e48ca81e"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/050_Product_reduction_over_a_dimension/init.cu",
+      "source_sha256": "530f40dda8905431a458a594110f605e479e3ba42990bb47f393bc8350a87e0f"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/052_Argmin_over_a_dimension/init.cu",
+      "source_sha256": "2cd65f265e2ace934ab655bd2ab9c268f6eab6bb72bc022fefc18a0b36cffb03"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/053_Min_reduction_over_a_dimension/init.cu",
+      "source_sha256": "8295a0c18a551637ef145aa229359a2059387c9ce726eccf71fd402ae386dd7f"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/054_conv_standard_3D_square_input_square_kernel/init.cu",
+      "source_sha256": "881e1a3233e08d894553990a5ee6587d27d7cf3013e222ebfb9047e02f957009"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/055_conv_standard_2D_asymmetric_input_square_kernel/init.cu",
+      "source_sha256": "8212143be135a6dfea81506dcbf43daaf99330929bd5010756a18472027955fa"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/056_conv_standard_2D_asymmetric_input_asymmetric_kernel/init.cu",
+      "source_sha256": "994147be7f067374dd849f692581f8d30c21127e4fe91d1bc4be864a0398dfcc"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/057_conv_transposed_2D_square_input_square_kernel/init.cu",
+      "source_sha256": "98e64931b30f4e0bc70bd56fa5e606a6f70cef26a9cd34629febcedfa4177475"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/058_conv_transposed_3D_asymmetric_input_asymmetric_kernel/init.cu",
+      "source_sha256": "49e21c9e6568de3632153cbbf802ef11f201eaec6b4e4066ca6d9a48abfbacb7"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/059_conv_standard_3D_asymmetric_input_square_kernel/init.cu",
+      "source_sha256": "398c17777c66c8083bf9b6d22a7e123417081a8c2ff7dd4816dedd93938b2672"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/060_conv_standard_3D_square_input_asymmetric_kernel/init.cu",
+      "source_sha256": "de62047190d0ad53afd8ddbd95b690bfa3c10592e48e4fe2cb64385fcd22a9bb"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/061_conv_transposed_3D_square_input_square_kernel/init.cu",
+      "source_sha256": "0c788a607120691ab9567628794fb2da60d6c932deb181b6d02008d087f6ccbe"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/062_conv_standard_2D_square_input_asymmetric_kernel/init.cu",
+      "source_sha256": "9c78252e742adb85880b9f86ef919157ada51adba015a0f38af4567b87ee58fd"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/063_conv_standard_2D_square_input_square_kernel/init.cu",
+      "source_sha256": "6bdeae47687ff2034617a7d41ec7cf75560f089f8c2824d3bf0842b47d52dde2"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/064_conv_transposed_1D/init.cu",
+      "source_sha256": "da3b06bfd3fa7061aa6d7409e95bae483ac4072e97ca32cbc6d44bd6a61fe372"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/065_conv_transposed_2D_square_input_asymmetric_kernel/init.cu",
+      "source_sha256": "1276bfdf0f0dc1450c475072c0f557cd2a0793a4565826067bc0c4ad9ad8e679"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/066_conv_standard_3D_asymmetric_input_asymmetric_kernel/init.cu",
+      "source_sha256": "f7d29e1656af0b170f2e362fc5e1cb6f800f4b2615de4bf0aaa67076d786720f"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/067_conv_standard_1D/init.cu",
+      "source_sha256": "c4749efadb759f19c2567570e9741751f1bfe7103ec7286f6e553ca80916b706"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/068_conv_transposed_3D_square_input_asymmetric_kernel/init.cu",
+      "source_sha256": "14741882cdb62ae83535f9c4a5b16b1a54e04db3d232e08c8c8d0a65b3629203"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/069_conv_transposed_2D_asymmetric_input_asymmetric_kernel/init.cu",
+      "source_sha256": "48359fef8a61f8d8e1351cd8a45938238695a909972bebedbe7acd083dc13519"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/070_conv_transposed_3D_asymmetric_input_square_kernel/init.cu",
+      "source_sha256": "164fb47412f3e8542dbbf7370f3bcec843aedf66863b8860b127f9daa65cd0a9"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/071_conv_transposed_2D_asymmetric_input_square_kernel/init.cu",
+      "source_sha256": "d0f3a0427872a59850363eb74b68485fe01a805d365b3d5f7656313dcc07182f"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/072_conv_transposed_3D_asymmetric_input_asymmetric_kernel_strided_padded_grouped/init.cu",
+      "source_sha256": "0185165431ed6cdb493a85155074dd15882b35f929fddbdad599c99182b631c3"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/073_conv_transposed_3D_asymmetric_input_square_kernel_strided_padded_grouped/init.cu",
+      "source_sha256": "3edc5c95911b11c4f4d75ed3e0119c10d7970f5ef3665dbadcaef81e8470c085"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/074_conv_transposed_1D_dilated/init.cu",
+      "source_sha256": "a862de7b30e0336d4caa63b5250a0471b9aa948596cbe9c4071114a2daefc6ac"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/075_conv_transposed_2D_asymmetric_input_asymmetric_kernel_strided_grouped_padded_dilated/init.cu",
+      "source_sha256": "0085fc5c2399216351148baffdc1822f30f011d24a549a68cedabc5408960907"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/076_conv_standard_1D_dilated_strided/init.cu",
+      "source_sha256": "aab17a635a1af7c50d0c0e56d78e1db90cbb40371f585e8d24fb574ed7679fed"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/077_conv_transposed_3D_square_input_square_kernel_padded_dilated_strided/init.cu",
+      "source_sha256": "c42bc47ef836930ad21b095d8907a788f935510b854c4934f8d5fec1a40aabe2"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/078_conv_transposed_2D_asymmetric_input_asymmetric_kernel_padded/init.cu",
+      "source_sha256": "0bf205d50a8f4516f04d5b99f75a9ed7549c3766a25c36bfb8a6280feffd804a"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/079_conv_transposed_1D_asymmetric_input_square_kernel_padded_strided_dilated/init.cu",
+      "source_sha256": "d3e4062a76c9350a06bd02b77ed1e12bfcaab249a251b549ae4b40893fdd58a4"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/080_conv_standard_2D_square_input_asymmetric_kernel_dilated_padded/init.cu",
+      "source_sha256": "6bff298fa801136ab9df2cd4c72093a77fa5e5d5146fb2ddc1a1d8f0dcc118ca"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/081_conv_transposed_2D_asymmetric_input_square_kernel_dilated_padded_strided/init.cu",
+      "source_sha256": "3717952ba450e3ed263bb98ba047affc9cb8f012f7546d8c6d59d8b6f1b7270f"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/082_conv_depthwise_2D_square_input_square_kernel/init.cu",
+      "source_sha256": "748a5cfa42b0277d7b301b7555189b95f33acbea7d6050e6b6d1ea42e9636f12"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/083_conv_depthwise_2D_square_input_asymmetric_kernel/init.cu",
+      "source_sha256": "d0a305d8d70f096a9450708ddb7746fbddaa7310e33d5904977cc7c2511f935e"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/084_conv_depthwise_2D_asymmetric_input_square_kernel/init.cu",
+      "source_sha256": "4174a2b8fca59566bd820d2160b0af12510eabcd21a941832af8e816aa736063"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/085_conv_depthwise_2D_asymmetric_input_asymmetric_kernel/init.cu",
+      "source_sha256": "a83d7289eafb00fefdd297b02cbae1a0933321a5b6c8465455e1f3b65b2d3a73"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/086_conv_depthwise_separable_2D/init.cu",
+      "source_sha256": "6a61a086c94f930e60c817207b63250b664ffe610bba1660e09abd0137aa9fcf"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/087_conv_pointwise_2D/init.cu",
+      "source_sha256": "fdf19657a8a997f5e95861ba2b9dd57217f866e31140d50b56b16709c2da879f"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/088_MinGPTNewGelu/init.cu",
+      "source_sha256": "e7e7a9a90cb3aaa3ff5d26f4c33d344f5d7ab36a526c48662b9eeef109c280a1"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/090_cumprod/init.cu",
+      "source_sha256": "cada1ea90db64a1c14d4d2be8329e93ddf380cd016640d4ca6ab142d11254629"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/093_masked_cumsum/init.cu",
+      "source_sha256": "c98ec688e86aea38d9dad24718aab069746d6ed3901543b9d036fcf95d1f27e1"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/094_MSELoss/init.cu",
+      "source_sha256": "3b9c523b3a8c08b34a84818b5d356c2c6982aeca96542a9c7c48934c89e85fe9"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/095_CrossEntropyLoss/init.cu",
+      "source_sha256": "35b4aba8bbcf85ee1c55ae25d17edea8e7b20545a63abd7a1365a5fd99f03b60"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/096_HuberLoss/init.cu",
+      "source_sha256": "1228c749dcd70c24561781cc831f1e2deffa1c0a6e3790a1690b6f59a2991c3a"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/097_CosineSimilarityLoss/init.cu",
+      "source_sha256": "28dc9ab2538b1f291b1d3161c4b3bbec5680fef994e6d9ffac4f87857b3e7735"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/098_KLDivLoss/init.cu",
+      "source_sha256": "90285c7c98b440dddd87b33d3180409f4ec01f85ab6ff3ac927caa2b3dc41ed2"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/099_TripletMarginLoss/init.cu",
+      "source_sha256": "ed2bf385cd7e30d7127020fa7172ba46bc063555086ebeac0787b4166053a2e3"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level1/100_HingeLoss/init.cu",
+      "source_sha256": "af05d261ab5b7e4c7ad6dff0029f59fd0c62c25c87036c4830fc629859027adc"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level2/001_Conv2D_ReLU_BiasAdd/init.cu",
+      "source_sha256": "df6083b369694d3d6323eb1c9e4b289303f40a477a0ae64fc6462e49cc64c838"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level2/002_ConvTranspose2d_BiasAdd_Clamp_Scaling_Clamp_Divide/init.cu",
+      "source_sha256": "d4da25999305283b10098c042a714833506326b378c84dc71dc82c19f39a0beb"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level2/004_Conv2d_Mish_Mish/init.cu",
+      "source_sha256": "8cb9977aaecead701353f55760b296cc5f3d96a10e5d1329dccee8eafe7ed54b"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level2/005_ConvTranspose2d_Subtract_Tanh/init.cu",
+      "source_sha256": "c66030b735f16bab1b2f6fb8fafb2a7215b9a698de4eeb6462e1c5f529ba60f1"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level2/006_Conv3d_Softmax_MaxPool_MaxPool/init.cu",
+      "source_sha256": "e577878055fea6a1523b8da894a3a22164f93c28c983d9c71c36d4cceac13fd9"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level2/007_Conv3d_ReLU_LeakyReLU_GELU_Sigmoid_BiasAdd/init.cu",
+      "source_sha256": "5bdcbb51113c0d107eb250f73b500835c11b4ffa0d2aa2388e84d035e91d9f0f"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level2/008_Conv3d_Divide_Max_GlobalAvgPool_BiasAdd_Sum/init.cu",
+      "source_sha256": "5584a2dd90e6d79fc8a8e58ab4495d2f97a005cb19feccb315616a6932885b3a"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level2/009_Matmul_Subtract_Multiply_ReLU/init.cu",
+      "source_sha256": "65075efc88f73c24684eb4a1b8f47f1e24a3ba7a23e4452123e08f18681e2e26"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level2/010_ConvTranspose2d_MaxPool_Hardtanh_Mean_Tanh/init.cu",
+      "source_sha256": "f3c254973f04c64add12faa6e0ef968775b62247a2c1780be8a55a85fba3930a"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level2/012_Gemm_Multiply_LeakyReLU/init.cu",
+      "source_sha256": "41b80b35336fdcc319f9987dfb9783e57343f68679420a8c2f74aa2b937c023a"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level2/013_ConvTranspose3d_Mean_Add_Softmax_Tanh_Scaling/init.cu",
+      "source_sha256": "1427ac7538cf343dbc9025adfb7f375b5f12807f189fa122cf86b92d88b1181d"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level2/014_Gemm_Divide_Sum_Scaling/init.cu",
+      "source_sha256": "edc29e5bf744ba2271b10c2a39c09d086b531655d4587b10bc4a6299e50fa5c2"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level2/015_ConvTranspose3d_BatchNorm_Subtract/init.cu",
+      "source_sha256": "9afd8f2c53951fc45ea057571876f9a810ee54ba33391b882f74a322f974ea79"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level2/017_Conv2d_InstanceNorm_Divide/init.cu",
+      "source_sha256": "811a89d5c03fc4b1226afdff9f6a376e8a29c4d240cbddb06087e3acedf1b648"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level2/018_Matmul_Sum_Max_AvgPool_LogSumExp_LogSumExp/init.cu",
+      "source_sha256": "d35f54e377cabebbebd729c99fd590dadd3cce60b76048aee5dd7b234b63a92e"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level2/020_ConvTranspose3d_Sum_ResidualAdd_Multiply_ResidualAdd/init.cu",
+      "source_sha256": "61457a1b1e15e8420c0e5b4551602e27153a9ba6e0307dfb8ddd776cb15e876c"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level2/023_Conv3d_GroupNorm_Mean/init.cu",
+      "source_sha256": "d6ce5a7d4ad9366ef5b5361c747229398d4447586a4c330128bf1d5166136224"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level2/024_Conv3d_Min_Softmax/init.cu",
+      "source_sha256": "5a459e5b134a7f6c7e4605a493acea92229ae8d6da05be8abb061e33084fb0af"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level2/025_Conv2d_Min_Tanh_Tanh/init.cu",
+      "source_sha256": "6a1de3a2db7592fb11927930e5ccf09f06d42ecf3fe1e378e5f72f20eacda703"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level2/026_ConvTranspose3d_Add_HardSwish/init.cu",
+      "source_sha256": "e7b57acba2bbcf7fec8455c399ad3f1b2a44c46e1a0c9410d7ec33cbeb4514a6"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level2/027_Conv3d_HardSwish_ReLU_Softmax_Mean/init.cu",
+      "source_sha256": "6ecbb4a66fdd91f44172fd4793bf873bbfda97bf6e3e7d12d38db396fae7c73d"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level2/029_Matmul_Mish_Mish/init.cu",
+      "source_sha256": "98e6d0e04bdf0520afabdb2a0a397a388fa726a37452083eb3e07315339f9db9"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level2/030_Gemm_GroupNorm_Hardtanh/init.cu",
+      "source_sha256": "5132a5ebcbf679142101e21439a3548207f7c27fa84d671d9ea618ed1cf09f96"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level2/032_Conv2d_Scaling_Min/init.cu",
+      "source_sha256": "60e01259d6573e8f2dbeb9d6f255247a50ad9811dbd4a8ab27f78dbc9f8abee1"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level2/033_Gemm_Scale_BatchNorm/init.cu",
+      "source_sha256": "01798664c15001bd73af9bd6a773707554172a4836b797aa9152156f364fb244"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level2/035_Conv2d_Subtract_HardSwish_MaxPool_Mish/init.cu",
+      "source_sha256": "1cbf0b4635d7674b8c75fb82ca2195d80790754589b13e69a4626251b1f80e04"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level2/036_ConvTranspose2d_Min_Sum_GELU_Add/init.cu",
+      "source_sha256": "c1359d82b34697ecca55e1cfe8899f97eb4a34f484aefcbb5e9d369a621b6f7b"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level2/037_Matmul_Swish_Sum_GroupNorm/init.cu",
+      "source_sha256": "1cbebf840f9fd7be8852e8f8a7af1b829669c4c46628805974858d8c5b5fe7c7"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level2/038_ConvTranspose3d_AvgPool_Clamp_Softmax_Multiply/init.cu",
+      "source_sha256": "54eb9ce2faef943b6478a3fd6a97e85a520e573e5775ce0942cdc55f11d9d954"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level2/039_Gemm_Scale_BatchNorm/init.cu",
+      "source_sha256": "a71ad3a910c77a1e74e95bc9d3f7f3d2a3d54041f6c623b8ca8afa787cb2c194"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level2/040_Matmul_Scaling_ResidualAdd/init.cu",
+      "source_sha256": "59480b1b21517871f934275dbcdb4e966133f5fefa9748439fedcab3af984fe4"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level2/042_ConvTranspose2d_GlobalAvgPool_BiasAdd_LogSumExp_Sum_Multiply/init.cu",
+      "source_sha256": "ec128e5a4dd9ef5de6216f59fb25896619a26ad8e430e9756bc3144b71be6489"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level2/043_Conv3d_Max_LogSumExp_ReLU/init.cu",
+      "source_sha256": "c1d5d5a97bf7ece91ea6019a63d38b46bb10da95721c0ab6ea70706e1ba1c443"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level2/045_Gemm_Sigmoid_Sum_LogSumExp/init.cu",
+      "source_sha256": "e4d6cd6367c340f85dbbc04c4f5e6b03a2c70538799001769843d774f2cba282"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level2/046_Conv2d_Subtract_Tanh_Subtract_AvgPool/init.cu",
+      "source_sha256": "28c923e1f3f16b4a5b5589cbd62ecf15fd05a650a6e255d4914d50a283897050"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level2/047_Conv3d_Mish_Tanh/init.cu",
+      "source_sha256": "66ba9eeb17e8d4e2da4271209fe260b0a351ebb86b153881c618433d70e14a63"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level2/048_Conv3d_Scaling_Tanh_Multiply_Sigmoid/init.cu",
+      "source_sha256": "85e4a7838e86db652c95ecfdae7ae78f09041911e3ad1e0db61e80726eaf8ab6"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level2/049_ConvTranspose3d_Softmax_Sigmoid/init.cu",
+      "source_sha256": "0d22be0df9f1ec034caae26f2a1ed4b2f8f729dc4ed320c1b9c6f358e1f5b168"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level2/050_ConvTranspose3d_Scaling_AvgPool_BiasAdd_Scaling/init.cu",
+      "source_sha256": "a1b16d5c4148b734584fe5903ccb65ae46fc0b47b9315471a90f4001c92f8c9a"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level2/051_Gemm_Subtract_GlobalAvgPool_LogSumExp_GELU_ResidualAdd/init.cu",
+      "source_sha256": "38039347c89d1dfc7d8c958c602f1e414a3ad9b30416f5322d826b4d85c14a06"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level2/052_Conv2d_Activation_BatchNorm/init.cu",
+      "source_sha256": "fb8eb46d30206c0e8bff1ec1bb6afd1ffbf2dfe53b840806abc3fb5178717057"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level2/053_Gemm_Scaling_Hardtanh_GELU/init.cu",
+      "source_sha256": "f996cea985a3b5b9b2c5c3009d686f5a0bd6208924616e923996937dca58bdc5"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level2/054_Conv2d_Multiply_LeakyReLU_GELU/init.cu",
+      "source_sha256": "f533c97709b7dea43dacf64f2e05fbe609e8742a5e63d50e50b45ed8b9c881db"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level2/055_Matmul_MaxPool_Sum_Scale/init.cu",
+      "source_sha256": "55fcb96de2c6870f22ab08cc351daf4749009cb75d2e75ad3400d53ef0df7848"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level2/056_Matmul_Sigmoid_Sum/init.cu",
+      "source_sha256": "48a8fd0d744c28a316ddcc3ecb824ec7ecf1813c7a4112e9336b5b6019bd1e58"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level2/057_Conv2d_ReLU_HardSwish/init.cu",
+      "source_sha256": "34c929ad93cbb093b4fc6b585c105b00a1c7e0a9b31bbbb3d2075cbd57f0c386"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level2/058_ConvTranspose3d_LogSumExp_HardSwish_Subtract_Clamp_Max/init.cu",
+      "source_sha256": "65bab26696116ba7790eba73e094d3a892bbdd839fdb0cd11b5066535ba64b99"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level2/059_Matmul_Swish_Scaling/init.cu",
+      "source_sha256": "17017a130efc29733907ad52f75b1ba1f2ef4e83dfcc98e55f7608ab3e8dfdf4"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level2/060_ConvTranspose3d_Swish_GroupNorm_HardSwish/init.cu",
+      "source_sha256": "9f809620c0b9ddd1461fbef744c46a372092101906d32acdc72b210f3af7ef32"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level2/061_ConvTranspose3d_ReLU_GroupNorm/init.cu",
+      "source_sha256": "0f2e71be5ad7cc8eec3c79713814dfcbf5307132174d00752ec2f941db64d024"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level2/062_Matmul_GroupNorm_LeakyReLU_Sum/init.cu",
+      "source_sha256": "d6863d47cfcafc5aae48c1af81437d9e81410ecf80f6bf9a27a94bf6f8fefcf1"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level2/063_Gemm_ReLU_Divide/init.cu",
+      "source_sha256": "455c4c767e6a2db76bec7e1e13b33d4ac75df1b3f3509873963aa81443c0ad20"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level2/064_Gemm_LogSumExp_LeakyReLU_LeakyReLU_GELU_GELU/init.cu",
+      "source_sha256": "1a5c58dfde1f8a10b3296ca6f44f3b489f4a6316d31339dacb101ba9479a7bb1"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level2/065_Conv2d_AvgPool_Sigmoid_Sum/init.cu",
+      "source_sha256": "7a35b7c48961740025afdee54616f9c99068af7e00497cb0599c368baa6d0d0e"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level2/066_Matmul_Dropout_Mean_Softmax/init.cu",
+      "source_sha256": "c0b97d8372a5fdadd4b34a56f11b672c49829c073bdf502eab51be89a4fdca81"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level2/067_Conv2d_GELU_GlobalAvgPool/init.cu",
+      "source_sha256": "6e1ba38951936ad1c1b35fdf0608d4562042087f1484093c6d4da82e708a0f34"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level2/068_Matmul_Min_Subtract/init.cu",
+      "source_sha256": "74f93baf8ed19d5758812b4b20c3f7d11b0a6e00b78fe9ba456e3617dc9f934f"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level2/069_Conv2d_HardSwish_ReLU/init.cu",
+      "source_sha256": "499b0fecfa4fb665b08ab4420b1689381ddf23a79be6a963a5121252709db3c8"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level2/070_Gemm_Sigmoid_Scaling_ResidualAdd/init.cu",
+      "source_sha256": "bfcf14ccf1dc2800898ffa5a8e5720636b59866b68135d0d773f9617c08f81fe"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level2/071_Conv2d_Divide_LeakyReLU/init.cu",
+      "source_sha256": "00abdb6e5901dd974ca51898ffe86c8a97302d4a01f869d78f81c2011477dec5"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level2/072_ConvTranspose3d_BatchNorm_AvgPool_AvgPool/init.cu",
+      "source_sha256": "16eb9d99b042adacb1a27e10aa83fbf05e0cd0e0071f6aa2aa2410c9b1df1656"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level2/074_ConvTranspose3d_LeakyReLU_Multiply_LeakyReLU_Max/init.cu",
+      "source_sha256": "52e91145acc0090fd56e3e557cc0d821108fe675e0edb5d8f0143de2b0d21a03"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level2/078_ConvTranspose3d_Max_Max_Sum/init.cu",
+      "source_sha256": "9c64b5db9920e2cf1458b82a603da7297132a18af1671c85aa0094023c6a2bc6"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level2/079_Conv3d_Multiply_InstanceNorm_Clamp_Multiply_Max/init.cu",
+      "source_sha256": "070f24b3527e296224b6a3b885f72ae1b3cfa46953f02c17d1a9ad5ba88c1cca"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level2/080_Gemm_Max_Subtract_GELU/init.cu",
+      "source_sha256": "87b00152f301d2a41baf0af87f4304f59eb4306092b9becfb00f648ba914da7d"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level2/082_Conv2d_Tanh_Scaling_BiasAdd_Max/init.cu",
+      "source_sha256": "5d7062d6e5969a40ba8cfc3c8bfcb32261503a7bb533237de8c8c207d21282a2"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level2/083_Conv3d_GroupNorm_Min_Clamp_Dropout/init.cu",
+      "source_sha256": "95de0d11c472d4d974de1c6c5e6ff86ae53ab85bedfb4abde6bf13a35d6c2494"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level2/084_Gemm_BatchNorm_Scaling_Softmax/init.cu",
+      "source_sha256": "c37a2939dc32b4cbc46197b424f00c29576ab61c6a294a597012663304893de2"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level2/085_Conv2d_GroupNorm_Scale_MaxPool_Clamp/init.cu",
+      "source_sha256": "1a9bdb49f74e36479609fcaf703ffd9cdd8fd8cd384ccff1416a1e120efd3a2e"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level2/087_Conv2d_Subtract_Subtract_Mish/init.cu",
+      "source_sha256": "fb73be9753758ca386db6d3a17a6f41cfec6debb5722ffe7c6e35362dcc593fb"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level2/088_Gemm_GroupNorm_Swish_Multiply_Swish/init.cu",
+      "source_sha256": "25a587219a0d83e8867c8375970d7115d232d9962c515e55f165368c20bdc1ef"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level2/089_ConvTranspose3d_MaxPool_Softmax_Subtract_Swish_Max/init.cu",
+      "source_sha256": "e1f27db18d39ae71c2d9f4ecd805e7774ebd63472dd3037b5c8b9fac8e6d8eb3"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level2/090_Conv3d_LeakyReLU_Sum_Clamp_GELU/init.cu",
+      "source_sha256": "8ccee1125534db60dd693fdfdbb57cfb44ef07804b21be9d66acb2b108843f7f"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level2/091_ConvTranspose2d_Softmax_BiasAdd_Scaling_Sigmoid/init.cu",
+      "source_sha256": "d4002758e867575ad6f2212c1d98bfe5536a0d468e3d07770b8743240a6bceae"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level2/092_Conv2d_GroupNorm_Tanh_HardSwish_ResidualAdd_LogSumExp/init.cu",
+      "source_sha256": "2da92aa21cd2653c313a5a9f69ca7f22d729851b3a325709a959a9bc261c9c90"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level2/095_Matmul_Add_Swish_Tanh_GELU_Hardtanh/init.cu",
+      "source_sha256": "e18b03a16ae361424da179ff343c0f0984343dc54e5cb394b6cdd113b9e62631"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level2/096_ConvTranspose3d_Multiply_Max_GlobalAvgPool_Clamp/init.cu",
+      "source_sha256": "7361150889c04678c93686fa253ac87107516ec35744bdb965290ae2729f1302"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level2/097_Matmul_BatchNorm_BiasAdd_Divide_Swish/init.cu",
+      "source_sha256": "2e6f86b383b0bbdc6ed610713c0321b5daf2faf2a509101ac4ceee20a6b78545"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level2/098_Matmul_AvgPool_GELU_Scale_Max/init.cu",
+      "source_sha256": "cc17f40025b92d4a52ae19e957116f5cfe84448fa517e0d777e702ea7e2b541f"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level2/099_Matmul_GELU_Softmax/init.cu",
+      "source_sha256": "b3f3797d9ea07c5638c269977b219e52f86347baf9e75dc82478ab1f9b001d0a"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level2/100_ConvTranspose3d_Clamp_Min_Divide/init.cu",
+      "source_sha256": "b9b423c399cdcb45ed4a8b6f9640f13962bcada7bff64fe05c9dd9129124dfe4"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level3/001_MLP/init.cu",
+      "source_sha256": "71a49037e080baf1f371b8c23f41d75d967a005bc78f0bcf7ca73a25cca505d6"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level3/002_ShallowWideMLP/init.cu",
+      "source_sha256": "d5fadd7cffcf5879274a3830dd8072f1731b4be07e6d50301bf20c086c56cca1"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level3/004_LeNet5/init.cu",
+      "source_sha256": "85edfe9b64f686ac510ba6309342e319ae939a6a039e432f8983913be6287d03"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level3/008_ResNetBasicBlock/init.cu",
+      "source_sha256": "c574e1f1e9ed147af10e2384c84303aeacd2c49ea98e90e7ac7c70ecb6086447"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level3/017_SqueezeNetFireModule/init.cu",
+      "source_sha256": "fc0bbe8e3fc1d7b18904700bcd9b6dd326be8b88e5500d244d7f1900be6cff18"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level3/021_EfficientNetMBConv/init.cu",
+      "source_sha256": "1d2ee119bf7680f97702e70e0f76738e0ab2b0f9ba4b84b5b31f18f16f4efc33"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level3/031_VisionAttention/init.cu",
+      "source_sha256": "9adfa73f2bb4b0c4acc7ab826df56f0f5966262af3005a64932bb7dd3c5a5d1b"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level3/032_ConvolutionalVisionTransformer/init.cu",
+      "source_sha256": "c4ca041b2e02ac341c90046e1a05e9fd17d33128875d17956476859e2c4e63c1"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench-cuda/level3/043_MinGPTCausalAttention/init.cu",
+      "source_sha256": "a3c0ffe69af8a5fee29bddfd7b5b2e17552a4806558edfda949676403ccbca39"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench.py",
+      "source_sha256": "cf62afb09495c4a64943c22a11617f12bad369101db879ebc1705ed620c5ba74"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelbench_cuda.py",
+      "source_sha256": "334a7ac872e0182b2956df3f8df6abba0ae849e9be982ee1324410e4d857bf70"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelblaster/optimization_database.json",
+      "source_sha256": "4b93cbd87c533225b8be8a933683303c552d152845353dfaf0117d1ac864b4a9"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelblaster/optimization_database_footer.md",
+      "source_sha256": "cf9b4453093c88c55def3687b8b84e10f3a1ed7f4d4e88ce1a351ab93a5e8f00"
+    },
+    {
+      "file": "vendor/KernelBlaster/data/kernelblaster/optimization_database_header.md",
+      "source_sha256": "c6855ee24070696e295fdbf0c09f87a11871e9464ae679e0652a0a97cbf32cab"
+    },
+    {
+      "file": "vendor/KernelBlaster/src/kernelblaster/__init__.py",
+      "source_sha256": "dd7d5f5e544e1d2923bf4f1aa548504255938f58a6e74a119356573e6ce9e36e"
+    },
+    {
+      "file": "vendor/KernelBlaster/src/kernelblaster/agents/__init__.py",
+      "source_sha256": "223688dcb49a1b449f586d085ab7ce1bcdca50520fc5ce813a59361e81bef3cf"
+    },
+    {
+      "file": "vendor/KernelBlaster/src/kernelblaster/agents/database.py",
+      "source_sha256": "431ad2958525a556362e3881c35fb033274e37d6a45cd9cdeb4b038ec9f84410"
+    },
+    {
+      "file": "vendor/KernelBlaster/src/kernelblaster/agents/feedback.py",
+      "source_sha256": "c561d14c411e6f47862600ecc20a0fa822688cb341b03b6303832146e495542e"
+    },
+    {
+      "file": "vendor/KernelBlaster/src/kernelblaster/agents/opt_ncu_minimal.py",
+      "source_sha256": "2d90f599173970de6b1728c796bd2a46cd46875cd2844ece47924110b2f6c319"
+    },
+    {
+      "file": "vendor/KernelBlaster/src/kernelblaster/agents/opt_ncu_rl.py",
+      "source_sha256": "de2f5d3337bfd8a1c2ecea72ac7082610ac0ea98fc934f98e9eb2673558710a1"
+    },
+    {
+      "file": "vendor/KernelBlaster/src/kernelblaster/agents/reprofile.py",
+      "source_sha256": "4dd9a0642dc9cd65770dacaf1e67f25d2baddc086973128cc3a3f9eb680d02e1"
+    },
+    {
+      "file": "vendor/KernelBlaster/src/kernelblaster/agents/rl_agents.py",
+      "source_sha256": "fba837e9d83589c3cc8768541b0cb9a6bf3b605d54cd4192bae32c578b28b226"
+    },
+    {
+      "file": "vendor/KernelBlaster/src/kernelblaster/agents/utils/__init__.py",
+      "source_sha256": "4eb12faba62582212527e85be5981c27ed62111256f745e7e02ed79e58a7331d"
+    },
+    {
+      "file": "vendor/KernelBlaster/src/kernelblaster/agents/utils/annotate_ncu.py",
+      "source_sha256": "00070205330af30f1b3aa6ed6ccaae5b49efd8d773c2bada758302f42763a480"
+    },
+    {
+      "file": "vendor/KernelBlaster/src/kernelblaster/agents/utils/batch_queue.py",
+      "source_sha256": "c37c8c16f695c7525d90a8f8b7f7b035083332a656141eb4b96e51f02e6d264c"
+    },
+    {
+      "file": "vendor/KernelBlaster/src/kernelblaster/agents/utils/commands.py",
+      "source_sha256": "3810d1f8f5131ce26c365d35b421a8defbe6f4c988a35a06ea2dbc8d9652642c"
+    },
+    {
+      "file": "vendor/KernelBlaster/src/kernelblaster/agents/utils/error.py",
+      "source_sha256": "51ff133bd568bc233fe584a56203e9dc07b34a330337e4f910a9ebc1b5ba79aa"
+    },
+    {
+      "file": "vendor/KernelBlaster/src/kernelblaster/agents/utils/file_operations.py",
+      "source_sha256": "3052dd112d279f7630e530c837ea72b4eeb259234391f3d54dcd40d8be085af2"
+    },
+    {
+      "file": "vendor/KernelBlaster/src/kernelblaster/agents/utils/local_llm.py",
+      "source_sha256": "d9c8f4200be14515605c76333931222d941c3b86f18ccfc918bc6c7ea6113f5b"
+    },
+    {
+      "file": "vendor/KernelBlaster/src/kernelblaster/agents/utils/parsing.py",
+      "source_sha256": "f32932de588add1c27f0c45c6e337141e48eece33cc1ae929fb7fa6b092e9eaa"
+    },
+    {
+      "file": "vendor/KernelBlaster/src/kernelblaster/agents/utils/query.py",
+      "source_sha256": "48b13d202445ec16f297773af11c20ea85ea79204d5d8efb683a3ec5d26f6e3f"
+    },
+    {
+      "file": "vendor/KernelBlaster/src/kernelblaster/agents/utils/timer.py",
+      "source_sha256": "dd6a31aeb1543607fc10c35a03376c1c6ee03eb480806a190a351044e1e6f85d"
+    },
+    {
+      "file": "vendor/KernelBlaster/src/kernelblaster/config/__init__.py",
+      "source_sha256": "6bc53fc4f1f6088743937590fd6d4ba71f28f363d5c1471c87ed2f673c7fce81"
+    },
+    {
+      "file": "vendor/KernelBlaster/src/kernelblaster/config/config.py",
+      "source_sha256": "5ec76a6346ff14da39085ccd03fa5fe160472298421fda78da52ad581b9c55a8"
+    },
+    {
+      "file": "vendor/KernelBlaster/src/kernelblaster/config/gpu_config.py",
+      "source_sha256": "dbeb811638a87fd6591232e3618da825fa1c6f7899e91433aa8b1d0f272156aa"
+    },
+    {
+      "file": "vendor/KernelBlaster/src/kernelblaster/graph/__init__.py",
+      "source_sha256": "1bae4ad7b5ed09a67696375000882568dd26268aaef4aef4e08afac864de6fef"
+    },
+    {
+      "file": "vendor/KernelBlaster/src/kernelblaster/graph/graph.py",
+      "source_sha256": "23d87c2dd4f36374327651af489ae62888a7991e320ffc6d46352b23b04df24c"
+    },
+    {
+      "file": "vendor/KernelBlaster/src/kernelblaster/graph/nodes/__init__.py",
+      "source_sha256": "275f6398ef6a786ddd4335fd6e4689e0235b548f3c6265d25875fa3838f89220"
+    },
+    {
+      "file": "vendor/KernelBlaster/src/kernelblaster/graph/nodes/optimization_rl_ncu.py",
+      "source_sha256": "a3429fd76da1e7f15af9d3824231222004fcd795f274bc42e072b9ecd108482a"
+    },
+    {
+      "file": "vendor/KernelBlaster/src/kernelblaster/graph/state.py",
+      "source_sha256": "f2e51dc6a92edee94e38d096fe4c09dab5dddd4c9e8bea43c340e052c6bd775a"
+    },
+    {
+      "file": "vendor/KernelBlaster/src/kernelblaster/resources/__init__.py",
+      "source_sha256": "284dde6976f260bf0d228f581531b23a72058c187a3893672efb7f19d53e492f"
+    },
+    {
+      "file": "vendor/KernelBlaster/src/kernelblaster/resources/client.py",
+      "source_sha256": "0f501dbf20dfafa5f3d36cc7337596bb4fb9064a683d95dffd00503e809d4162"
+    },
+    {
+      "file": "vendor/KernelBlaster/src/kernelblaster/resources/servers.py",
+      "source_sha256": "71a3ed56e96188444d202fde3cc829bdea46f2e83fff31820775184104faa903"
+    },
+    {
+      "file": "vendor/KernelBlaster/src/kernelblaster/servers/__init__.py",
+      "source_sha256": "dd7d5f5e544e1d2923bf4f1aa548504255938f58a6e74a119356573e6ce9e36e"
+    },
+    {
+      "file": "vendor/KernelBlaster/src/kernelblaster/servers/compile.py",
+      "source_sha256": "5cc1695e9a02eda580deb5ea7f08869874d6c82eed8775c169ba258610ebe21b"
+    },
+    {
+      "file": "vendor/KernelBlaster/src/kernelblaster/servers/cuda_env/CMakeLists.txt",
+      "source_sha256": "3dc7fac071ae5714dbbe54dab91daa4718fbe0e2ec0c7408c74d4e14d578c526"
+    },
+    {
+      "file": "vendor/KernelBlaster/src/kernelblaster/servers/gpu.py",
+      "source_sha256": "ab29faa54958ee3416466e14ad987be411296436d67a0ff77c6dbebdc27f7e8f"
+    },
+    {
+      "file": "vendor/KernelBlaster/src/kernelblaster/servers/management.py",
+      "source_sha256": "ca28cb28d588ec6d43d1ff7b88a2670c3032634473f0b9d34187aa250a9c86e7"
+    },
+    {
+      "file": "vendor/KernelBlaster/src/kernelblaster/servers/serve_api.py",
+      "source_sha256": "f5bbd63fe80aaf4fd7fe521e6f6ce3b93bd5d64ac81a4c0f57a9c5f9f9a50ec9"
+    },
+    {
+      "file": "vendor/KernelBlaster/src/kernelblaster/servers/server_logging.py",
+      "source_sha256": "57fcf243cc845ad811744e7af325a0156e2a4e83742054c40d56ab34a28ca20a"
+    },
+    {
+      "file": "vendor/KernelBlaster/src/kernelblaster/servers/utils/__init__.py",
+      "source_sha256": "676a003b3e3b09ad1eb9db7489be5a3f48c995fa95bb42053d379bb479e09f31"
+    },
+    {
+      "file": "vendor/KernelBlaster/src/kernelblaster/servers/utils/process_management.py",
+      "source_sha256": "abdc7000887bee1fbbaabb3667a5cd5e8d101e629267ee05c929455278e2650b"
+    },
+    {
+      "file": "vendor/KernelBlaster/src/kernelblaster/workflow/__init__.py",
+      "source_sha256": "141556e941e3a7b55531dc7f849631369cbd03ae42f0365e23c258a9ebfa2701"
+    },
+    {
+      "file": "vendor/KernelBlaster/src/kernelblaster/workflow/workflow.py",
+      "source_sha256": "301601bc17a37aec2bda7aab88d3d35884d26417abb6f8206ca57cbec9e9bea8"
+    },
+    {
+      "file": "vendor/KernelBlaster/utils/__init__.py",
+      "source_sha256": "0ae523b50f04bb88d21db41a2399c9901856281a61890eb5d725004f85806ff0"
+    },
+    {
+      "file": "vendor/KernelBlaster/utils/arguments.py",
+      "source_sha256": "fcc311f6b8fb8b64e6d198c6a9d6ae9ca8e498a74000c0a2bed16c31d2e745fd"
+    }
+  ]
+}

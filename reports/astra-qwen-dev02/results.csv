@@ -1,0 +1,7 @@
+kernel,variant,repeat,rounds_completed,rounds_requested,status,correct,reference_label,baseline_latency_us,optimized_latency_us,speedup
+rms,astra_style,0,5,5,complete,True,SGLang sgl_kernel; contract=sgl_full; merge_outputs=preallocated,203.10367792844772,307.96992152929306,0.6594919299907318
+rms,relay,0,5,5,complete,True,SGLang sgl_kernel; contract=sgl_full; merge_outputs=preallocated,203.1804783642292,301.54976069927216,0.6737875629317971
+silu,astra_style,0,5,5,complete,True,SGLang sgl_kernel; contract=sgl_full; merge_outputs=preallocated,20.67391961812973,19.170559681952,1.0784202423465528
+silu,relay,0,5,5,complete,True,SGLang sgl_kernel; contract=sgl_full; merge_outputs=preallocated,20.621119663119316,16.237439876422286,1.2699735808144479
+merge,astra_style,0,5,5,complete,True,SGLang sgl_kernel; contract=sgl_full; merge_outputs=preallocated,68.11488062143326,68.43424074351788,0.9953333284827176
+merge,relay,0,5,5,complete,True,SGLang sgl_kernel; contract=sgl_full; merge_outputs=preallocated,68.63104082643986,64.81951951980591,1.0588020604729926

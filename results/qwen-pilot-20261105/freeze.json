@@ -1,0 +1,23 @@
+{
+  "phase": "development",
+  "frozen_utc": "2026-11-05T23:18:48.248376+00:00",
+  "source_hashes": {
+    "run.py": "7dae5051432a7631fc863ade1daf85da1be107dad9b2fa9c6e783d44b8ed8ad6",
+    "roles.py": "ee4b3bfe4d12311f08172643b5831eb2de7510dd4bf1207aa5c2d48daacac311",
+    "memory.py": "9c99243798815d2c38afc5c0d68012461ced781436ef3c0f2de1e868da131e52",
+    "model_client.py": "283a6e05792366678734acbb8c2e71dace0e702e0ea4c173c67eaae8a83d244a",
+    "matrix.py": "f9717aff46fcef73e0ab1f8772fbd2001596c6e6960be814c3f0e71f46714399",
+    "evaluation/evaluate.py": "17ff25176eb46e1b42992f011109eee12080d765673a5c117f73c5eaf388d307",
+    "evaluation/driver.cu": "8e05f7ef2f4cfb250f775d4bae5ee2c5c69bdf30b66adacc0239397b2aaf8077",
+    "research/protocol.md": "0b44492f5f85712f4832dcc9eab9bcd2f4bac2d86e9ab30423a254d366fcaa97",
+    "tasks/catalog.json": "dbc8ae963d90cc6c8960b83a3782d771ad62fe3a7b228aa1fa8b2f4e11faacb4",
+    "tasks/CONTRACT.md": "9bcf799c07d7c4f242f2b15135796c2e3b9695cc7123045e841da15fd0b5190f",
+    "inference/provenance.json": "b2df6667ff22aa109813d7b8ef64d8063a03250a66e2d9bffd84163b69d9545f"
+  },
+  "experience_bank_sha256": "a60c760d084a78e4621eb76645d2412cb14e5cd0daf507101c25521dbfadd0ed",
+  "formal_experiments_authorized_to_start": false,
+  "planned_unique_runs": 32,
+  "repeats": 1,
+  "original_experience_bank_sha256": "f0eaf3aaa672bccb1304171ef73ca013239e8bde7c64b219cab846d79516727c",
+  "packaging_note": "Machine paths were replaced with placeholders in the packaged source bank; metrics and code are unchanged."
+}

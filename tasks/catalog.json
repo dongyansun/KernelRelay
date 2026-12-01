@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "dtype": "float32",
+  "contract": "CONTRACT.md",
+  "tasks": [
+    {"id":"source_rms", "split":"source", "family":"rms", "B":64, "D":2048,"x_col_stride":1,"x_padding":0,"residual_padding":0,"output_padding":0,"layout":0,"source":"sources/rms.cu","baseline":"baselines/rms.cu"},
+    {"id":"source_rms_wide", "split":"source", "family":"rms", "B":256, "D":8192,"x_col_stride":1,"x_padding":0,"residual_padding":0,"output_padding":0,"layout":0,"source":"sources/rms.cu","baseline":"baselines/rms.cu"},
+    {"id":"source_silu", "split":"source", "family":"silu", "B":512, "D":1024,"x_col_stride":1,"x_padding":0,"residual_padding":0,"output_padding":0,"layout":0,"source":"sources/silu.cu","baseline":"baselines/silu.cu"},
+    {"id":"source_silu_wide", "split":"source", "family":"silu", "B":128, "D":8192,"x_col_stride":1,"x_padding":0,"residual_padding":0,"output_padding":0,"layout":0,"source":"sources/silu.cu","baseline":"baselines/silu.cu"},
+    {"id":"rms_shape", "split":"target", "family":"rms", "category":"supported_shape_control", "B":256, "D":4096,"x_col_stride":1,"x_padding":0,"residual_padding":0,"output_padding":0,"layout":0,"source":"sources/rms.cu","baseline":"baselines/rms.cu"},
+    {"id":"rms_strided", "split":"target", "family":"rms", "category":"column_stride_adaptation", "B":128, "D":1025,"x_col_stride":2,"x_padding":7,"residual_padding":11,"output_padding":5,"layout":0,"source":"sources/rms.cu","baseline":"baselines/rms.cu"},
+    {"id":"silu_shape", "split":"target", "family":"silu", "category":"supported_shape_control", "B":1024, "D":2048,"x_col_stride":1,"x_padding":0,"residual_padding":0,"output_padding":0,"layout":0,"source":"sources/silu.cu","baseline":"baselines/silu.cu"},
+    {"id":"silu_interleaved", "split":"target", "family":"silu", "category":"interleaved_layout_adaptation", "B":256, "D":4096,"x_col_stride":1,"x_padding":5,"residual_padding":0,"output_padding":7,"layout":1,"source":"sources/silu.cu","baseline":"baselines/silu.cu"}
+  ]
+}

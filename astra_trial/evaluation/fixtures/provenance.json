@@ -1,0 +1,13 @@
+{
+  "source": "vendor/Astra/test/rms/rms_v1.cu",
+  "upstream_commit": "34380e20a6714794202c0079d397b00c1b71b6f2",
+  "upstream_sha256": "5186ca418a7156587aaedecacde08cae7da4906b6148be3e06f36362ea38052b",
+  "modified_sha256": "f4280e73f57860d6556879e53bd028db2370204aad9759e8f4a8190f22e87a8d",
+  "kind": "deterministic contract repair, not agent optimization",
+  "changes": [
+    "Make apply-kernel residual pointer mutable",
+    "Write z to residual in the existing apply pass after reading original input/residual",
+    "Copy FP32 residual work buffer back to residual storage (no-op alias for contiguous FP32)"
+  ],
+  "scope": "Use identical repaired initial source for both target arms; original v1/ultimate are separately qualified"
+}
