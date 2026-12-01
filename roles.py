@@ -4,7 +4,7 @@ Loads the original role instructions from the pinned Astra prompts.py at runtime
 Only interface-specific PyBind/tool assumptions are replaced; KernelRelay adds
 contracts, retrieval evidence, immutable validation and structured output rules.
 Source: Anjiang-Wei/Astra 34380e20a6714794202c0079d397b00c1b71b6f2.
-Astra README declares Apache-2.0; upstream checkout retains attribution.
+Astra README declares Apache-2.0; see THIRD_PARTY.md for attribution.
 """
 from __future__ import annotations
 import importlib.util
@@ -19,7 +19,7 @@ def _astra():
     name = '_kernelrelay_upstream_astra_prompts'
     if name in sys.modules:
         return sys.modules[name]
-    spec = importlib.util.spec_from_file_location(name, ROOT / 'vendor/Astra/prompts.py')
+    spec = importlib.util.spec_from_file_location(name, ROOT / 'third_party/astra_prompts.py')
     if spec is None or spec.loader is None:
         raise ImportError('Pinned Astra prompt file is missing')
     mod = importlib.util.module_from_spec(spec)

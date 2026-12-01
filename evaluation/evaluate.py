@@ -83,7 +83,7 @@ def parse_ncu_csv(text):
     return list(kernels.values())
 def evaluate(task_id,candidate,output,phase='search',nvcc='/usr/local/cuda-12.9/bin/nvcc',timeout=90,profile=False,ncu='/usr/local/cuda-12.9/bin/ncu'):
     started=time.monotonic();output=pathlib.Path(output).resolve();output.mkdir(parents=True,exist_ok=True)
-    task=next(t for t in json.loads((ROOT/'tasks/catalog.json').read_text())['tasks'] if t['id']==task_id)
+    task=next(t for t in json.loads((ROOT/'kernels/catalog.json').read_text())['tasks'] if t['id']==task_id)
     candidate=pathlib.Path(candidate).resolve();exe=output/'kernel';driver=pathlib.Path(__file__).with_name('driver.cu').resolve()
     result={'task_id':task_id,'phase':phase,'candidate_path':str(candidate),'code_sha256':hashlib.sha256(candidate.read_bytes()).hexdigest(),'driver_sha256':hashlib.sha256(driver.read_bytes()).hexdigest(),'task':task,'correct':False,'profile':{'available':False,'requested':profile}}
     result.update(cache_hit=False,compile_invocations=0)

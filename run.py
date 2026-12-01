@@ -65,11 +65,11 @@ class Evaluator:
         report['report_path']=str(d/'paired_result.json');return report
 
 def task_spec(task_id):
-    catalog=json.loads((ROOT/'tasks/catalog.json').read_text())
+    catalog=json.loads((ROOT/'kernels/catalog.json').read_text())
     t=next(x for x in catalog['tasks'] if x['id']==task_id)
     out={k:v for k,v in t.items() if k not in ('source','baseline')}
     out.update(task_id=task_id,dtype='float32',language='cuda',gpu_arch='sm_86',compute_capability='8.6',shape=[t['B'],t['D']],width=t['D'],contiguous=t['x_col_stride']==1 and t['x_padding']==0,
-               features=['reduction','residual_write'] if t['family']=='rms' else ['elementwise','activation'],contract=(ROOT/'tasks/CONTRACT.md').read_text())
+               features=['reduction','residual_write'] if t['family']=='rms' else ['elementwise','activation'],contract=(ROOT/'kernels/CONTRACT.md').read_text())
     return t,out
 
 def run(a):
@@ -88,7 +88,7 @@ def run(a):
     bank=ExperienceBank(records)
     mode='none' if a.variant in ('M0','M1','S1','source') else ('random' if a.variant=='M2-random' else 'matched')
     multi=a.variant.startswith('M') or a.variant=='source'
-    baseline=evaluator.evaluate(a.task,(ROOT/'tasks'/task['baseline']).read_text(),'runtime_reference',phase='heldout')
+    baseline=evaluator.evaluate(a.task,(ROOT/'kernels'/task['baseline']).read_text(),'runtime_reference',phase='heldout')
     if not baseline.get('correct'):raise RuntimeError('Trusted deterministic baseline failed')
     baseline_us=baseline['latency_us']
     def file_hash(path):return hashlib.sha256(Path(path).read_bytes()).hexdigest()
@@ -98,15 +98,10 @@ def run(a):
         'max_output_tokens_requested':a.max_output_tokens,'provider_output_cap_supported':a.provider=='http',
         'paired_remeasurement_repeats':3,'final_validation_excluded_from_search_budget':True,
         'compile_cache_policy':'per_run_content_cache; shared seed/reference prewarmed uniformly'}
-    model_provenance=json.loads((ROOT/'inference/provenance.json').read_text()) if a.provider=='http' else {}
     result={'run_id':out.name,'experiment':a.experiment.split(','),'variant':a.variant,'task_id':a.task,'repeat':a.repeat,'phase':a.phase,
             'model':a.model,'provider':a.provider,'bank_hash':bank.bank_hash,'baseline_latency_us':baseline_us,'target_speedup':a.target_speedup,
-            'protocol_hash':file_hash(ROOT/'research/protocol.md'),
             'controller_hash':hashlib.sha256(b''.join((ROOT/p).read_bytes() for p in ('run.py','memory.py','roles.py','model_client.py'))).hexdigest(),
-            'task_manifest_hash':file_hash(ROOT/'tasks/catalog.json'),
-            'model_revision':model_provenance.get('model_revision'),
-            'quantization':'Q4_K_M' if model_provenance else None,
-            'model_provenance':model_provenance,
+            'task_manifest_hash':file_hash(ROOT/'kernels/catalog.json'),
             'decoding':{'temperature':a.temperature,'max_output_tokens':a.max_output_tokens,'seed_base':a.repeat*1000},
             'evaluator_hash':hashlib.sha256(((ROOT/'evaluation/evaluate.py').read_bytes()+(ROOT/'evaluation/driver.cu').read_bytes())).hexdigest(),
             'seed_hash':None,'target_reached':False,'search_target_reached':False,'search_target_crossings':[],
@@ -154,13 +149,13 @@ def run(a):
         except (ValueError,TypeError):return {'parse_error':True,'raw_response':ret['text'][-1000:]}
     try:
         if a.start=='shared':
-            code=(ROOT/'tasks'/task['baseline']).read_text()
+            code=(ROOT/'kernels'/task['baseline']).read_text()
             report=evaluator.evaluate(a.task,code,'seed',profile=True)
             account_evaluation(report)
             current={'code':code,**report,'candidate_id':'seed'}
             result['seed_hash']=hashlib.sha256(code.encode()).hexdigest();archive_valid(current)
         elif a.variant!='M0':
-            ib=ImplementationBank([{'implementation_id':family,'source_task_id':'upstream_'+family,'family':family,'dtype':'float32','language':'cuda','requirements':{'family':family},'code':(ROOT/'tasks/sources'/f'{family}.cu').read_text()} for family in ['rms','silu']])
+            ib=ImplementationBank([{'implementation_id':family,'source_task_id':'upstream_'+family,'family':family,'dtype':'float32','language':'cuda','requirements':{'family':family},'code':(ROOT/'kernels/sources'/f'{family}.cu').read_text()} for family in ['rms','silu']])
             selection=ib.retrieve(spec,k=1);dump(out/'implementation_retrieval.json',selection)
             code=selection['records'][0]['code']
             report=evaluator.evaluate(a.task,code,'retrieved_source',profile=True);account_evaluation(report,True)
@@ -237,7 +232,7 @@ def run(a):
             final=evaluator.evaluate(a.task,candidate['code'],f'final-{rank:02d}',phase='heldout')
             final_reports.append({'candidate_id':candidate['candidate_id'],'correct':bool(final.get('correct')),'report_path':final.get('report_path')})
             if final.get('correct'):
-                paired_final=evaluator.evaluate_pair(a.task,(ROOT/'tasks'/task['baseline']).read_text(),candidate['code'],f'final-{rank:02d}-reference-pair',phase='heldout',repeats=3)
+                paired_final=evaluator.evaluate_pair(a.task,(ROOT/'kernels'/task['baseline']).read_text(),candidate['code'],f'final-{rank:02d}-reference-pair',phase='heldout',repeats=3)
                 if not paired_final.get('correct'):
                     final_reports[-1]['paired_correct']=False
                     continue

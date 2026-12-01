@@ -1,12 +1,12 @@
 """KernelRelay's auditable, frozen historical memory adapters.
 
 Reuses KernelBlaster's OptimizationEntry and StateProfile dataclasses verbatim
-by importing its pinned, dependency-light database module. Retrieval policy and
+from its pinned database module. Retrieval policy and
 cross-task isolation below are KernelRelay additions, not a reproduction of the
 upstream learned/LLM state matcher. In particular, upstream LLMInterface mock
 fallbacks are never called.
 Upstream: NVlabs/KernelBlaster 84237f91a391971e566cd9066bfb7e9514e957ee,
-Apache-2.0; see vendor/KernelBlaster/LICENSE.
+Apache-2.0; see third_party/LICENSE-KernelBlaster.
 """
 from __future__ import annotations
 import copy
@@ -28,7 +28,7 @@ def _load_upstream():
     name = '_kernelrelay_upstream_kernelblaster_database'
     if name in sys.modules:
         return sys.modules[name]
-    path = ROOT / 'vendor/KernelBlaster/src/kernelblaster/agents/database.py'
+    path = ROOT / 'third_party/kernelblaster_types.py'
     spec = importlib.util.spec_from_file_location(name, path)
     if spec is None or spec.loader is None:
         raise ImportError(f'Cannot load pinned KernelBlaster database from {path}')
